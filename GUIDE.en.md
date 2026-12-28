@@ -9,6 +9,24 @@ Windows x64 · 0.0.5.1 · Luciel
 - Use **File** to open a song or a video. Open a folder or a playlist to queue several tracks. Normal playback needs no additional VST3 setup.
 - Start at a low volume. A fresh copy starts with **DJ off, EQ automatic and SN off**. If you bring over existing settings, your saved choices take precedence.
 
+## Play a gapless album
+
+Even a short interruption can break the applause at a live show or the beat in a continuous mix. MPC-UT reads ahead and feeds compatible MP3 tracks to one audio output. Keep the original files separate.
+
+- Open the local album folder and arrange the playlist in track order. Turn off DJ and shuffle, then play at normal speed. Gapless playback is automatic for compatible tracks.
+- Pauses and fades in the recording remain audible. Try DJ when you want to overlap separate recordings.
+- If you hear an unexpected break, try MP3s with a matching sample rate and channel layout. Enable the internal audio filters and temporarily disable ReplayGain, external filter overrides and A–B repeat.
+
+## How we recorded the samples
+
+For the album comparison we split one continuous performance across two MP3 files and played them in MPC-HC 2.8.5 and MPC-UT 0.0.5.1. For the DJ comparison we used a fading track followed by a separate piece, with DJ off and on in MPC-UT. These original demonstration tracks are identical within each comparison.
+
+All four examples use 44.1 kHz stereo, normal playback speed, SN off, flat manual EQ and no manual VST. We captured each player separately through the same virtual output and encoded a ten-second excerpt of the captured samples as MP3. No gaps were inserted or removed in editing.
+
+- In the two seconds around the midpoint we measured the longest stretch below −60 dBFS in 10 ms blocks before MP3 encoding. In this recording it was about 0.26 seconds for MPC-HC and zero for MPC-UT. Packet timing varied by up to about 17 ms in the MPC-HC excerpt. Results depend on the playback environment.
+- In MPC-UT the second part started about 27 ms earlier than the reference made by decoding the MP3s separately. Sample-accurate reconstruction of the original performance is unverified.
+- In this example DJ brought the next track in about 1.5 seconds earlier. Other transitions can differ.
+
 ## Choose a listening setup
 
 | What you want | Where to start |
